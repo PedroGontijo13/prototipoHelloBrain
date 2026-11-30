@@ -14,7 +14,7 @@ export async function generateMetadata({ params }: { params: Params }) {
   const product = productPages[handle as ProductHandle];
   if (!product) return {};
   return {
-    title: `Hellobrain ${product.name} — Protótipo 2`,
+    title: `Hellobrain ${product.name}`,
     description: product.lead,
   };
 }

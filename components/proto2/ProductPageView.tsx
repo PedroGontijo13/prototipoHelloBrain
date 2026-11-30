@@ -31,11 +31,11 @@ export default function ProductPageView({ handle }: { handle: ProductHandle }) {
         <span className="text-tertiary">Primeira compra: HELLO10 · 10% off</span>
       </div>
 
-      <SiteHeader basePath="/prototipo-2" />
+      <SiteHeader basePath="/" />
 
       <div className="mx-auto max-w-6xl px-4 pt-4 sm:px-6">
         <nav aria-label="Breadcrumb" className="flex items-center gap-1 font-body text-xs text-foreground/50">
-          <Link href="/prototipo-2" className="hover:text-foreground">
+          <Link href="/" className="hover:text-foreground">
             Início
           </Link>
           <ChevronRight size={12} />
@@ -136,7 +136,7 @@ export default function ProductPageView({ handle }: { handle: ProductHandle }) {
           })}
         </div>
         <Link
-          href="/prototipo-2#duvidas"
+          href="/#duvidas"
           className="mt-4 inline-block font-body text-sm font-semibold text-accent hover:underline"
         >
           Ver todas as dúvidas →
@@ -157,7 +157,7 @@ export default function ProductPageView({ handle }: { handle: ProductHandle }) {
             <p className="font-body text-sm text-foreground/70">{other.lead}</p>
           </div>
           <Link
-            href={`/prototipo-2/produto/${other.handle}`}
+            href={`/produto/${other.handle}`}
             className="flex-none font-heading text-sm font-bold text-accent hover:underline"
           >
             Ver {other.name} →
@@ -173,7 +173,7 @@ export default function ProductPageView({ handle }: { handle: ProductHandle }) {
         ctaLabel="Comprar"
       />
 
-      <SiteFooter basePath="/prototipo-2" />
+      <SiteFooter basePath="" />
     </div>
   );
 }

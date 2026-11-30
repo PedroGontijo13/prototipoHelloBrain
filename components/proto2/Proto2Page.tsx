@@ -176,7 +176,7 @@ export default function Proto2Page() {
                 <span className="font-heading text-2xl font-extrabold text-foreground">{productDetails.focus.price}</span>
                 <span className="font-body text-sm text-foreground/50 line-through">{productDetails.focus.compareAt}</span>
               </div>
-              <Link href="/prototipo-2/produto/focus">
+              <Link href="/produto/focus">
                 <Button className="w-full">Ver Focus</Button>
               </Link>
             </Card>
@@ -210,7 +210,7 @@ export default function Proto2Page() {
                   {productDetails.nostress.compareAt}
                 </span>
               </div>
-              <Link href="/prototipo-2/produto/nostress">
+              <Link href="/produto/nostress">
                 <Button className="w-full">Ver NoStress</Button>
               </Link>
             </Card>

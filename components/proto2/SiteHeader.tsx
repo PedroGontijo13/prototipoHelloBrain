@@ -10,7 +10,7 @@ interface SiteHeaderProps {
   /**
    * Base path to the landing page. Pass "" when this header is rendered ON the
    * landing page itself (nav links become plain in-page anchors like "#focus");
-   * pass "/prototipo-2" from another route so links become "/prototipo-2#focus".
+   * pass "/" from another route (e.g. a product page) so links become "/#focus".
    */
   basePath: string;
 }
