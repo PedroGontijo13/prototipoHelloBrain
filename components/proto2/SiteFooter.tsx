@@ -31,16 +31,16 @@ export default function SiteFooter({ basePath }: SiteFooterProps) {
           <Link href={`${basePath}/produto/nostress`} className="text-background/80 hover:text-background">
             NoStress
           </Link>
-          <a href={`${basePath}#oferta`} className="text-background/80 hover:text-background">
+          <a href={`${basePath}/#oferta`} className="text-background/80 hover:text-background">
             Combo
           </a>
         </div>
         <div className="flex flex-col gap-2 font-body text-sm">
           <strong className="mb-1 font-heading text-xs uppercase tracking-wide text-tertiary">Hellobrain</strong>
-          <a href={`${basePath}#historia`} className="text-background/80 hover:text-background">
+          <a href={`${basePath}/#historia`} className="text-background/80 hover:text-background">
             Nossa história
           </a>
-          <a href={`${basePath}#duvidas`} className="text-background/80 hover:text-background">
+          <a href={`${basePath}/#duvidas`} className="text-background/80 hover:text-background">
             Dúvidas
           </a>
           <a href="https://cademeupedido.com.br" className="text-background/80 hover:text-background">
